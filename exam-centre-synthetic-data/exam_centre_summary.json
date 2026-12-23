@@ -1,0 +1,65 @@
+{
+  "exam_name": "State University Combined Semester Examination - Dec 2026",
+  "exam_centre_code": "EC-HYD-015",
+  "exam_centre_name": "Deccan Institute of Technology - Main Exam Block",
+  "exam_shift": "Shift 1 - Morning (09:30 AM - 12:30 PM)",
+  "total_rooms": 15,
+  "capacity_per_room": 40,
+  "total_students": 600,
+  "total_faculty": 30,
+  "faculty_per_room": 2,
+  "pwd_students": 42,
+  "scribe_required_students": 28,
+  "extra_time_students": 34,
+  "gender_distribution": {
+    "Male": 295,
+    "Female": 288,
+    "Other": 17
+  },
+  "branch_distribution": {
+    "EEE": 76,
+    "ME": 66,
+    "ECE": 86,
+    "CE": 67,
+    "CSE": 153,
+    "IT": 80,
+    "AIDS": 72
+  },
+  "college_distribution": {
+    "CLG-105": 89,
+    "CLG-102": 142,
+    "CLG-101": 126,
+    "CLG-104": 123,
+    "CLG-103": 120
+  },
+  "paper_medium_distribution": {
+    "English": 410,
+    "Telugu": 76,
+    "Tamil": 25,
+    "Hindi": 75,
+    "Kannada": 14
+  },
+  "gov_id_type_distribution": {
+    "Driving License": 45,
+    "Voter ID": 64,
+    "PAN Card": 36,
+    "Aadhaar": 416,
+    "Passport": 39
+  },
+  "pwd_category_distribution": {
+    "Visual Impairment (Blindness)": 8,
+    "Low Vision": 8,
+    "Specific Learning Disability (Dyslexia)": 6,
+    "Locomotor Disability": 9,
+    "Cerebral Palsy / Upper Limb": 7,
+    "Hearing Impairment": 4
+  },
+  "pwd_rooms": [
+    "R-101",
+    "R-102",
+    "R-103",
+    "R-104",
+    "R-105"
+  ],
+  "data_note": "All records, names, phone numbers, emails, and government IDs are synthetic/masked dummy data."
+}
