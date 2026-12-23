@@ -58,6 +58,26 @@ backend\.venv\Scripts\python scripts\reset_demo.py                  # rooms 201 
 backend\.venv\Scripts\python scripts\reset_demo.py --registrations  # also load the 150 demo registrations
 ```
 
+### Use the exam-centre dataset (600 students, 15 rooms)
+
+The repo's `exam-centre-synthetic-data/` folder can replace the 150-student demo. With the backend running:
+
+```powershell
+backend\.venv\Scripts\python scripts\load_exam_centre_data.py --check-original
+```
+
+The script resets the database and loads rooms R-101 to R-305. R-101 to R-105 are on the ground floor, and every room has 40 seats. It then sends the 600 students through the signed webhook, so they appear on Live transfer. Add `--direct` to write straight to the database without a running server.
+
+The dataset has no email, date of birth or exam date, so the script fills them in:
+
+- **Email:** `<roll>@example.com`.
+- **Date of birth:** a fixed synthetic date per roll number. Student logins are written to `sample_data/exam_centre_logins.csv`.
+- **Exam date:** `--exam-date`, which defaults to `2027-04-17`. "Shift 1 - Morning" becomes the FN session.
+
+`--check-original` runs the SeatSync verifier on the seating that ships with the dataset and prints its violations.
+
+This dataset fills all 600 seats exactly, so there are no spare seats. Closing a room then gives a "40 seats short" explanation instead of a plan.
+
 ---
 
 ## Demo script (about 5 minutes)
