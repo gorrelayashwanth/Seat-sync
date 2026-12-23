@@ -1,0 +1,151 @@
+registration_id,version,roll_number,full_name,email,date_of_birth,branch,course_code,course_name,exam_date,exam_session,needs_accessible_seat,status
+REG000001,1,CS001,Yuvan Zaveri,cs001@example.com,2006-10-25,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000002,1,CS002,Myra Varghese,cs002@example.com,2005-03-25,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000003,1,CS003,Isha Wadia,cs003@example.com,2006-11-28,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000004,1,CS004,Vihaan Joshi,cs004@example.com,2005-02-10,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000005,1,CS005,Tara Hegde,cs005@example.com,2005-02-11,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000006,1,CS006,Navya Varghese,cs006@example.com,2005-06-08,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000007,1,CS007,Vihaan Rao,cs007@example.com,2006-02-23,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,yes,confirmed
+REG000008,1,CS008,Veer Rao,cs008@example.com,2005-06-09,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000009,1,CS009,Aarav Pillai,cs009@example.com,2005-04-21,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000010,1,CS010,Aarav Kamath,cs010@example.com,2005-04-30,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000011,1,CS011,Pranav Elango,cs011@example.com,2006-06-29,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000012,1,CS012,Vihaan Desai,cs012@example.com,2005-01-12,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000013,1,CS013,Saanvi Menon,cs013@example.com,2006-04-27,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000014,1,CS014,Myra Nair,cs014@example.com,2005-03-29,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000015,1,CS015,Sara Menon,cs015@example.com,2006-10-21,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000016,1,CS016,Yuvan Menon,cs016@example.com,2005-07-26,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000017,1,CS017,Dhruv Varghese,cs017@example.com,2005-01-20,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000018,1,CS018,Myra Sethi,cs018@example.com,2005-11-06,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000019,1,CS019,Mahi Hegde,cs019@example.com,2005-10-28,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000020,1,CS020,Arjun Arora,cs020@example.com,2005-06-08,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000021,1,CS021,Nikhil Desai,cs021@example.com,2005-09-26,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000022,1,CS022,Kabir Fernandes,cs022@example.com,2006-01-12,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000023,1,CS023,Mahi Zaveri,cs023@example.com,2005-04-14,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000024,1,CS024,Nikhil Rao,cs024@example.com,2006-09-10,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000025,1,CS025,Arjun Chandran,cs025@example.com,2006-11-20,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000026,1,CS026,Pranav Hegde,cs026@example.com,2005-09-10,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000027,1,CS027,Zoya Desai,cs027@example.com,2006-04-08,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000028,1,CS028,Laksh Kamath,cs028@example.com,2006-08-04,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000029,1,CS029,Anaya Bhat,cs029@example.com,2005-07-27,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000030,1,CS030,Riya Nair,cs030@example.com,2005-07-10,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000031,1,IT001,Sara Desai,it001@example.com,2006-05-12,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000032,1,IT002,Kiara Hegde,it002@example.com,2005-03-02,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000033,1,IT003,Nila Chandran,it003@example.com,2005-02-27,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000034,1,IT004,Kabir Fernandes,it004@example.com,2005-10-05,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000035,1,IT005,Avni Varghese,it005@example.com,2005-06-28,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000036,1,IT006,Nikhil Rao,it006@example.com,2005-03-09,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000037,1,IT007,Laksh Varghese,it007@example.com,2005-03-27,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000038,1,IT008,Navya Bhat,it008@example.com,2005-03-21,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000039,1,IT009,Mahi Lal,it009@example.com,2006-05-02,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000040,1,IT010,Arjun Joshi,it010@example.com,2006-02-23,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000041,1,IT011,Veer Hegde,it011@example.com,2005-03-02,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000042,1,IT012,Yuvan Arora,it012@example.com,2005-10-13,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000043,1,IT013,Anaya Joshi,it013@example.com,2005-05-27,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000044,1,IT014,Arjun Elango,it014@example.com,2005-03-12,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000045,1,IT015,Navya Rao,it015@example.com,2006-12-02,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000046,1,IT016,Kian Yadav,it016@example.com,2006-08-01,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000047,1,IT017,Navya Hegde,it017@example.com,2006-09-25,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000048,1,IT018,Sara Joshi,it018@example.com,2006-10-19,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000049,1,IT019,Advik Upadhyay,it019@example.com,2005-07-13,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000050,1,IT020,Anaya Sethi,it020@example.com,2006-09-20,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000051,1,IT021,Pranav Elango,it021@example.com,2005-07-23,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000052,1,IT022,Sara Bhat,it022@example.com,2006-06-21,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000053,1,IT023,Isha Arora,it023@example.com,2005-08-21,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000054,1,IT024,Laksh Pillai,it024@example.com,2005-04-10,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000055,1,IT025,Mahi Zaveri,it025@example.com,2006-07-15,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000056,1,IT026,Tara Nair,it026@example.com,2006-06-24,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000057,1,IT027,Saanvi Pillai,it027@example.com,2006-10-07,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000058,1,IT028,Navya Hegde,it028@example.com,2006-01-26,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000059,1,IT029,Mahi Upadhyay,it029@example.com,2006-05-04,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000060,1,IT030,Kiara Kamath,it030@example.com,2005-10-07,IT,NOC-IT01,Database Management Systems,2027-04-17,FN,no,confirmed
+REG000061,1,AD001,Anaya Yadav,ad001@example.com,2005-12-03,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000062,1,AD002,Vihaan Varghese,ad002@example.com,2005-11-12,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000063,1,AD003,Nila Wadia,ad003@example.com,2006-08-06,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000064,1,AD004,Meera Wadia,ad004@example.com,2005-09-22,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000065,1,AD005,Avni Pillai,ad005@example.com,2005-10-20,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000066,1,AD006,Sara Pillai,ad006@example.com,2005-07-08,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000067,1,AD007,Arjun Varghese,ad007@example.com,2006-02-12,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000068,1,AD008,Zoya Pillai,ad008@example.com,2005-07-25,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000069,1,AD009,Meera Wadia,ad009@example.com,2005-08-01,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000070,1,AD010,Saanvi Arora,ad010@example.com,2006-11-01,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000071,1,AD011,Nila Bhat,ad011@example.com,2005-08-06,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000072,1,AD012,Arjun Desai,ad012@example.com,2005-11-20,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000073,1,AD013,Navya Joshi,ad013@example.com,2005-12-16,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000074,1,AD014,Dhruv Upadhyay,ad014@example.com,2005-11-28,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000075,1,AD015,Arjun Kamath,ad015@example.com,2006-03-15,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000076,1,AD016,Pranav Elango,ad016@example.com,2006-04-19,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000077,1,AD017,Arjun Menon,ad017@example.com,2005-05-17,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000078,1,AD018,Laksh Nair,ad018@example.com,2006-11-09,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000079,1,AD019,Nila Joshi,ad019@example.com,2006-06-11,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000080,1,AD020,Meera Nair,ad020@example.com,2006-10-13,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000081,1,AD021,Laksh Menon,ad021@example.com,2005-01-27,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000082,1,AD022,Riya Pillai,ad022@example.com,2005-07-11,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000083,1,AD023,Kabir Yadav,ad023@example.com,2005-02-15,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000084,1,AD024,Nila Ghosh,ad024@example.com,2005-10-30,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000085,1,AD025,Saanvi Menon,ad025@example.com,2005-06-17,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000086,1,AD026,Kian Desai,ad026@example.com,2005-03-24,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000087,1,AD027,Avni Chandran,ad027@example.com,2006-09-28,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000088,1,AD028,Arjun Iyer,ad028@example.com,2005-05-09,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000089,1,AD029,Nila Elango,ad029@example.com,2005-07-17,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000090,1,AD030,Arjun Wadia,ad030@example.com,2005-04-11,AIDS,NOC-AD01,Introduction to Machine Learning,2027-04-17,FN,no,confirmed
+REG000091,1,EC001,Rohan Hegde,ec001@example.com,2006-02-02,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000092,1,EC002,Navya Fernandes,ec002@example.com,2005-02-11,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000093,1,EC003,Kian Desai,ec003@example.com,2006-01-20,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000094,1,EC004,Yuvan Hegde,ec004@example.com,2005-12-14,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000095,1,EC005,Kiara Sethi,ec005@example.com,2005-09-07,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000096,1,EC006,Pranav Hegde,ec006@example.com,2006-02-19,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000097,1,EC007,Navya Chandran,ec007@example.com,2006-01-22,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000098,1,EC008,Ishaan Kamath,ec008@example.com,2006-10-26,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000099,1,EC009,Anaya Wadia,ec009@example.com,2005-04-08,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000100,1,EC010,Isha Sethi,ec010@example.com,2005-11-27,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000101,1,EC011,Pranav Iyer,ec011@example.com,2006-01-02,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000102,1,EC012,Dhruv Sethi,ec012@example.com,2006-05-11,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,yes,confirmed
+REG000103,1,EC013,Aarav Elango,ec013@example.com,2005-11-07,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000104,1,EC014,Riya Joshi,ec014@example.com,2005-10-12,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000105,1,EC015,Vihaan Iyer,ec015@example.com,2006-03-17,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000106,1,EC016,Nila Upadhyay,ec016@example.com,2006-04-24,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000107,1,EC017,Kian Wadia,ec017@example.com,2005-07-04,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000108,1,EC018,Yuvan Upadhyay,ec018@example.com,2005-09-20,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000109,1,EC019,Laksh Thakur,ec019@example.com,2005-06-23,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000110,1,EC020,Kabir Arora,ec020@example.com,2005-10-21,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000111,1,EC021,Riya Fernandes,ec021@example.com,2006-05-23,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000112,1,EC022,Dhruv Nair,ec022@example.com,2005-04-02,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000113,1,EC023,Veer Desai,ec023@example.com,2005-04-30,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000114,1,EC024,Anaya Zaveri,ec024@example.com,2005-05-05,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000115,1,EC025,Kabir Desai,ec025@example.com,2006-02-26,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000116,1,EC026,Yuvan Fernandes,ec026@example.com,2005-07-25,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000117,1,EC027,Diya Elango,ec027@example.com,2006-10-09,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000118,1,EC028,Meera Chandran,ec028@example.com,2006-11-27,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000119,1,EC029,Arjun Lal,ec029@example.com,2005-03-29,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000120,1,EC030,Laksh Hegde,ec030@example.com,2006-09-19,ECE,NOC-EC01,Digital Circuits,2027-04-17,FN,no,confirmed
+REG000121,1,ME001,Arjun Joshi,me001@example.com,2005-05-29,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000122,1,ME002,Saanvi Iyer,me002@example.com,2005-06-26,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000123,1,ME003,Nila Fernandes,me003@example.com,2006-07-18,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000124,1,ME004,Rohan Oberoi,me004@example.com,2005-05-19,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000125,1,ME005,Laksh Thakur,me005@example.com,2006-09-11,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000126,1,ME006,Myra Oberoi,me006@example.com,2006-04-30,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000127,1,ME007,Nikhil Desai,me007@example.com,2006-10-14,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000128,1,ME008,Aarav Chandran,me008@example.com,2005-12-23,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000129,1,ME009,Kabir Kamath,me009@example.com,2005-02-06,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000130,1,ME010,Laksh Oberoi,me010@example.com,2005-08-12,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000131,1,ME011,Nikhil Bhat,me011@example.com,2006-11-03,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000132,1,ME012,Myra Desai,me012@example.com,2005-01-31,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000133,1,ME013,Kiara Nair,me013@example.com,2005-10-23,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000134,1,ME014,Aarav Arora,me014@example.com,2006-11-17,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000135,1,ME015,Saanvi Pillai,me015@example.com,2006-05-30,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000136,1,ME016,Kabir Menon,me016@example.com,2005-11-25,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000137,1,ME017,Yuvan Fernandes,me017@example.com,2005-08-01,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000138,1,ME018,Sara Arora,me018@example.com,2006-06-18,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000139,1,ME019,Reyansh Menon,me019@example.com,2005-12-27,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000140,1,ME020,Anaya Oberoi,me020@example.com,2006-03-19,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000141,1,ME021,Arjun Zaveri,me021@example.com,2005-07-09,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,yes,confirmed
+REG000142,1,ME022,Nila Bhat,me022@example.com,2005-12-15,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000143,1,ME023,Meera Thakur,me023@example.com,2006-03-27,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000144,1,ME024,Riya Elango,me024@example.com,2006-04-12,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000145,1,ME025,Arjun Rao,me025@example.com,2005-07-08,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000146,1,ME026,Reyansh Thakur,me026@example.com,2006-11-08,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000147,1,ME027,Veer Rao,me027@example.com,2005-11-11,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000148,1,ME028,Ishaan Lal,me028@example.com,2005-06-10,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000149,1,ME029,Anaya Varghese,me029@example.com,2006-08-19,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
+REG000150,1,ME030,Kian Hegde,me030@example.com,2005-04-16,MECH,NOC-ME01,Engineering Mechanics,2027-04-17,FN,no,confirmed
