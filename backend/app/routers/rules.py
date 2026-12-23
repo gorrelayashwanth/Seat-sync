@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, ValidationError
 from sqlmodel import Session, select
 
-from ..agent.llm import understand_rule
+from ..agent.llm import people_index, understand_rule
 from ..db import get_session
 from ..models import Registration, Role, Rule, iso, utcnow
 from ..rules_schema import RULE_HELP, RuleSpec
@@ -53,7 +53,7 @@ def understand(body: RuleText, principal: Principal = require(Role.EXAMCELL), se
     rooms = [r.name for r in list_rooms(session)]
     regs = session.exec(select(Registration)).all()
     courses = sorted({r.course_code for r in regs})
-    result, offline, note = understand_rule(body.text, rooms, courses, list({r.full_name for r in regs}))
+    result, offline, note = understand_rule(body.text, rooms, courses, people_index(regs))
     if result.kind == "unclear":
         return {"ok": False, "question": result.question or "Please rephrase the rule.", "offline": offline,
                 "note": note}

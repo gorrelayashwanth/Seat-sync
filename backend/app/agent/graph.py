@@ -21,7 +21,7 @@ from ..services.planner import generate, latest_active_plan, log_change, replan
 from ..services.rooms import find_room, list_rooms
 from ..services.seats import suggest_grid
 from ..services.verifier import verify_plan
-from .llm import understand_change
+from .llm import people_index, understand_change
 from .schemas import UnderstoodChange
 
 MAX_ATTEMPTS = 2
@@ -167,8 +167,7 @@ def node_understand(state: AgentState) -> AgentState:
         rooms = [r.name for r in list_rooms(s)]
         regs = s.exec(select(Registration)).all()
         courses = sorted({r.course_code for r in regs})
-        names = list({r.full_name for r in regs})
-        change, mapping, offline, note = understand_change(state["text"], rooms, courses, names)
+        change, mapping, offline, note = understand_change(state["text"], rooms, courses, people_index(regs))
         validated, question = validate_change(s, change, mapping, state["exam_date"], state["exam_session"])
     if question:
         _step(run_id, "understand", f"Question: {question}", status="question")

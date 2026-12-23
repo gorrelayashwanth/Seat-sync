@@ -13,10 +13,13 @@ from app.models import Registration
 
 def test_redaction_removes_personal_data():
     text = "Seat CS151 (cs151@example.com, Aarav Arora) late in NOC-CS01, room 204"
-    out, mapping = redact(text, ["204", "NOC-CS01"], ["Aarav Arora"])
+    people = {"aarav arora": "CS151", "cs151@example.com": "CS151"}
+    out, mapping = redact(text, ["204", "NOC-CS01"], people)
     assert "CS151" not in out and "example.com" not in out and "Aarav" not in out
     assert "NOC-CS01" in out and "204" in out
-    assert set(mapping.values()) == {"CS151", "cs151@example.com", "Aarav Arora"}
+    assert mapping == {"STUDENT_1": "CS151"}  # one student, one placeholder
+    out2, mapping2 = redact("move ZZ999 and unknown@x.org", [], {})
+    assert "ZZ999" not in out2 and "unknown@x.org" not in out2 and len(mapping2) == 2
 
 
 def test_offline_parser():

@@ -44,28 +44,45 @@ def agent_status() -> dict:
     return {"offline": not online, "model": s.anthropic_model if online else None}
 
 
-def redact(text: str, protected: list[str], known_names: list[str]) -> tuple[str, dict[str, str]]:
-    """Replace emails, roll-number-like tokens and known student names with placeholders."""
+def people_index(registrations) -> dict[str, str | None]:
+    """Lower-cased name / email -> roll number (None when a name is shared by two students)."""
+    index: dict[str, str | None] = {}
+    for r in registrations:
+        for key in (r.full_name.strip().lower(), r.email.strip().lower()):
+            if key in index and index[key] != r.roll_number:
+                index[key] = None
+            else:
+                index.setdefault(key, r.roll_number)
+    return index
+
+
+def redact(text: str, protected: list[str], people: dict[str, str | None]) -> tuple[str, dict[str, str]]:
+    """Replace roll numbers, emails and known student names with STUDENT_n placeholders.
+
+    Every identifier of the same student shares one placeholder, which maps back to the roll number.
+    """
     mapping: dict[str, str] = {}
     keep = {p.upper() for p in protected}
 
     def placeholder(value: str) -> str:
+        target = people.get(value.strip().lower(), value) or value
         for k, v in mapping.items():
-            if v.upper() == value.upper():
+            if v.upper() == target.upper():
                 return k
         key = f"STUDENT_{len(mapping) + 1}"
-        mapping[key] = value
+        mapping[key] = target
         return key
 
     out = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", lambda m: placeholder(m.group(0)), text)
-    for name in sorted({n for n in known_names if n and len(n) > 3}, key=len, reverse=True):
+    names = sorted({k for k in people if "@" not in k and len(k) > 3}, key=len, reverse=True)
+    for name in names:
         out = re.sub(rf"\b{re.escape(name)}\b", lambda m: placeholder(m.group(0)), out, flags=re.I)
 
     def roll(m):
         token = m.group(0)
         if token.upper() in keep or token.upper().startswith("STUDENT_"):
             return token
-        return placeholder(token)
+        return placeholder(token.upper())
 
     out = re.sub(r"(?<![\w-])(?:\d{0,4}[A-Za-z]{1,6}\d{2,5})(?![\w-])", roll, out)
     return out, mapping
@@ -95,10 +112,10 @@ def _parse(system: str, payload: dict, schema):
     return resp.parsed_output
 
 
-def understand_change(text: str, rooms: list[str], courses: list[str], known_names: list[str]):
+def understand_change(text: str, rooms: list[str], courses: list[str], people: dict[str, str | None]):
     """Returns (UnderstoodChange, placeholder mapping, offline flag, note)."""
     status = agent_status()
-    redacted, mapping = redact(text, rooms + courses, known_names)
+    redacted, mapping = redact(text, rooms + courses, people)
     if status["offline"]:
         return offline.parse_change(text, rooms), {}, True, None
     try:
@@ -114,9 +131,9 @@ def understand_change(text: str, rooms: list[str], courses: list[str], known_nam
     return result, mapping, False, None
 
 
-def understand_rule(text: str, rooms: list[str], courses: list[str], known_names: list[str]):
+def understand_rule(text: str, rooms: list[str], courses: list[str], people: dict[str, str | None]):
     status = agent_status()
-    redacted, _ = redact(text, rooms + courses, known_names)
+    redacted, _ = redact(text, rooms + courses, people)
     if status["offline"]:
         return offline.parse_rule(text, rooms, courses), True, None
     try:
