@@ -1,0 +1,16 @@
+room_number,block,floor,capacity,assigned_students,pwd_accessible,pwd_students_count,scribe_students_count,exam_shift,invigilator_count,primary_invigilator_id,primary_invigilator_name,assistant_invigilator_id,assistant_invigilator_name
+R-101,Block A,Ground Floor,40,40,Yes,9,7,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC001,Dr. Aishwarya Patel,FAC002,Ishaan Krishnan
+R-102,Block A,Ground Floor,40,40,Yes,9,6,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC003,Dr. Sravani Banerjee,FAC004,Priya Shetty
+R-103,Block A,Ground Floor,40,40,Yes,8,5,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC005,Dr. Kavya Bose,FAC006,Dev Shetty
+R-104,Block A,Ground Floor,40,40,Yes,8,5,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC007,Dr. Pragya Varma,FAC008,Yash Bansal
+R-105,Block A,Ground Floor,40,40,Yes,8,5,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC009,Dr. Bhavana Nair,FAC010,Deepak Krishnan
+R-201,Block A,First Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC011,Dr. Sneha Varma,FAC012,Ishaan Venkatesh
+R-202,Block A,First Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC013,Dr. Rhea Bose,FAC014,Gopal Rathod
+R-203,Block A,First Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC015,Dr. Rohit Bose,FAC016,Harish Verma
+R-204,Block A,First Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC017,Dr. Kavya Deshmukh,FAC018,Aishwarya Chatterjee
+R-205,Block A,First Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC019,Dr. Tejaswini Kumar,FAC020,Sreeja Tiwari
+R-301,Block B,Second Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC021,Dr. Niharika Rao,FAC022,Deepak Nair
+R-302,Block B,Second Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC023,Dr. Archana Choudhary,FAC024,Sandhya Syed
+R-303,Block B,Second Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC025,Dr. Dev Sharma,FAC026,Venkat Sastry
+R-304,Block B,Second Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC027,Dr. Sreeja Naidu,FAC028,Janani Shaik
+R-305,Block B,Second Floor,40,40,No,0,0,Shift 1 - Morning (09:30 AM - 12:30 PM),2,FAC029,Dr. Dev Mishra,FAC030,Priyanka Deshmukh
