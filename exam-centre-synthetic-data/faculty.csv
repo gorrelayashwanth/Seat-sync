@@ -1,0 +1,31 @@
+faculty_id,name,gender,designation,department,role,assigned_room,block,floor,exam_shift,email,phone_synthetic
+FAC001,Dr. Aishwarya Patel,Female,Associate Professor,Computer Science & Engineering,Primary Invigilator,R-101,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),aishwarya.patel.001@example.edu,+91-90000-00001
+FAC002,Ishaan Krishnan,Male,Assistant Professor,Electronics & Communication,Assistant Invigilator,R-101,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),ishaan.krishnan.002@example.edu,+91-90000-00002
+FAC003,Dr. Sravani Banerjee,Female,Professor,Electrical & Electronics,Primary Invigilator,R-102,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),sravani.banerjee.003@example.edu,+91-90000-00003
+FAC004,Priya Shetty,Female,Senior Lecturer,Mechanical Engineering,Assistant Invigilator,R-102,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),priya.shetty.004@example.edu,+91-90000-00004
+FAC005,Dr. Kavya Bose,Female,Professor,Civil Engineering,Primary Invigilator,R-103,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),kavya.bose.005@example.edu,+91-90000-00005
+FAC006,Dev Shetty,Male,Assistant Professor,Information Technology,Assistant Invigilator,R-103,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),dev.shetty.006@example.edu,+91-90000-00006
+FAC007,Dr. Pragya Varma,Female,Professor,AI & Data Science,Primary Invigilator,R-104,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),pragya.varma.007@example.edu,+91-90000-00007
+FAC008,Yash Bansal,Male,Senior Lecturer,Computer Science & Engineering,Assistant Invigilator,R-104,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),yash.bansal.008@example.edu,+91-90000-00008
+FAC009,Dr. Bhavana Nair,Female,Professor,Electronics & Communication,Primary Invigilator,R-105,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),bhavana.nair.009@example.edu,+91-90000-00009
+FAC010,Deepak Krishnan,Male,Assistant Professor,Electrical & Electronics,Assistant Invigilator,R-105,Block A,Ground Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),deepak.krishnan.010@example.edu,+91-90000-00010
+FAC011,Dr. Sneha Varma,Female,Professor,Mechanical Engineering,Primary Invigilator,R-201,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),sneha.varma.011@example.edu,+91-90000-00011
+FAC012,Ishaan Venkatesh,Male,Assistant Professor,Civil Engineering,Assistant Invigilator,R-201,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),ishaan.venkatesh.012@example.edu,+91-90000-00012
+FAC013,Dr. Rhea Bose,Female,Associate Professor,Information Technology,Primary Invigilator,R-202,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),rhea.bose.013@example.edu,+91-90000-00013
+FAC014,Gopal Rathod,Male,Assistant Professor,AI & Data Science,Assistant Invigilator,R-202,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),gopal.rathod.014@example.edu,+91-90000-00014
+FAC015,Dr. Rohit Bose,Male,Associate Professor,Computer Science & Engineering,Primary Invigilator,R-203,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),rohit.bose.015@example.edu,+91-90000-00015
+FAC016,Harish Verma,Male,Assistant Professor,Electronics & Communication,Assistant Invigilator,R-203,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),harish.verma.016@example.edu,+91-90000-00016
+FAC017,Dr. Kavya Deshmukh,Female,Professor,Electrical & Electronics,Primary Invigilator,R-204,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),kavya.deshmukh.017@example.edu,+91-90000-00017
+FAC018,Aishwarya Chatterjee,Female,Assistant Professor,Mechanical Engineering,Assistant Invigilator,R-204,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),aishwarya.chatterjee.018@example.edu,+91-90000-00018
+FAC019,Dr. Tejaswini Kumar,Female,Associate Professor,Civil Engineering,Primary Invigilator,R-205,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),tejaswini.kumar.019@example.edu,+91-90000-00019
+FAC020,Sreeja Tiwari,Female,Assistant Professor,Information Technology,Assistant Invigilator,R-205,Block A,First Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),sreeja.tiwari.020@example.edu,+91-90000-00020
+FAC021,Dr. Niharika Rao,Female,Professor,AI & Data Science,Primary Invigilator,R-301,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),niharika.rao.021@example.edu,+91-90000-00021
+FAC022,Deepak Nair,Male,Assistant Professor,Computer Science & Engineering,Assistant Invigilator,R-301,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),deepak.nair.022@example.edu,+91-90000-00022
+FAC023,Dr. Archana Choudhary,Female,Professor,Electronics & Communication,Primary Invigilator,R-302,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),archana.choudhary.023@example.edu,+91-90000-00023
+FAC024,Sandhya Syed,Female,Assistant Professor,Electrical & Electronics,Assistant Invigilator,R-302,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),sandhya.syed.024@example.edu,+91-90000-00024
+FAC025,Dr. Dev Sharma,Male,Associate Professor,Mechanical Engineering,Primary Invigilator,R-303,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),dev.sharma.025@example.edu,+91-90000-00025
+FAC026,Venkat Sastry,Male,Senior Lecturer,Civil Engineering,Assistant Invigilator,R-303,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),venkat.sastry.026@example.edu,+91-90000-00026
+FAC027,Dr. Sreeja Naidu,Female,Associate Professor,Information Technology,Primary Invigilator,R-304,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),sreeja.naidu.027@example.edu,+91-90000-00027
+FAC028,Janani Shaik,Female,Assistant Professor,AI & Data Science,Assistant Invigilator,R-304,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),janani.shaik.028@example.edu,+91-90000-00028
+FAC029,Dr. Dev Mishra,Male,Associate Professor,Computer Science & Engineering,Primary Invigilator,R-305,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),dev.mishra.029@example.edu,+91-90000-00029
+FAC030,Priyanka Deshmukh,Female,Assistant Professor,Electronics & Communication,Assistant Invigilator,R-305,Block B,Second Floor,Shift 1 - Morning (09:30 AM - 12:30 PM),priyanka.deshmukh.030@example.edu,+91-90000-00030
