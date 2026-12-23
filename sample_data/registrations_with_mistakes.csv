@@ -1,0 +1,7 @@
+registration_id,version,roll_number,full_name,email,date_of_birth,branch,course_code,course_name,exam_date,exam_session,needs_accessible_seat,status
+REG000001,1,CS001,Yuvan Zaveri,cs001@example.com,2006-10-25,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000002,1,CS002,Myra Varghese,not-an-email,2005-03-25,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000003,1,CS003,Isha Wadia,cs003@example.com,2006-11-28,CSE,NOC-CS01,Programming in Java,2027-04-17,EVENING,no,confirmed
+REG000001,1,CS004,Vihaan Joshi,cs004@example.com,2005-02-10,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000005,1,CS005,Tara Hegde,cs005@example.com,31/02/2006,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
+REG000006,1,CS006,Navya Varghese,cs006@example.com,2005-06-08,CSE,NOC-CS01,Programming in Java,2027-04-17,FN,no,confirmed
