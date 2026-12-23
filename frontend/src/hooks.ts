@@ -4,7 +4,10 @@ import { api } from "./api";
 export type LiveMessage = { id: number; channel: string; data: any };
 export type StreamState = "connecting" | "open" | "closed";
 
-/** One EventSource per page; calls onMessage for every backend event. */
+/**
+ * Live backend events. Uses Server-Sent Events; if the stream cannot stay open
+ * (some proxies and tunnels block it), falls back to polling /api/events/poll.
+ */
 export function useEventStream(onMessage: (m: LiveMessage) => void, enabled = true) {
   const [state, setState] = useState<StreamState>("connecting");
   const handler = useRef(onMessage);
@@ -13,30 +16,62 @@ export function useEventStream(onMessage: (m: LiveMessage) => void, enabled = tr
   useEffect(() => {
     if (!enabled) return;
     let es: EventSource | null = null;
-    let retry: ReturnType<typeof setTimeout> | undefined;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     let stopped = false;
+    let lastId = -1;
+    let sseFailures = 0;
+    let polling = false;
+
+    const deliver = (m: LiveMessage) => {
+      if (typeof m?.id === "number") {
+        if (m.id <= lastId) return;
+        lastId = m.id;
+      }
+      handler.current(m);
+    };
+
+    const poll = async () => {
+      if (stopped) return;
+      try {
+        const r = await api<{ messages: LiveMessage[]; latest: number }>(`/api/events/poll?after=${lastId}`);
+        if (lastId < 0) lastId = r.latest;
+        else r.messages.forEach(deliver);
+        setState("open");
+      } catch {
+        setState("closed");
+      }
+      timer = setTimeout(poll, 1500);
+    };
+
+    const startPolling = () => {
+      if (polling || stopped) return;
+      polling = true;
+      es?.close();
+      clearTimeout(timer);
+      poll();
+    };
+
     const connect = () => {
       setState("connecting");
+      let opened = false;
       es = new EventSource("/api/events/stream", { withCredentials: true });
-      es.addEventListener("hello", () => setState("open"));
-      es.onopen = () => setState("open");
+      const giveUp = setTimeout(() => { if (!opened) startPolling(); }, 5000);
+      es.addEventListener("hello", () => { opened = true; sseFailures = 0; setState("open"); });
       es.onmessage = (ev) => {
-        try {
-          handler.current(JSON.parse(ev.data));
-        } catch {
-          /* ignore malformed */
-        }
+        try { deliver(JSON.parse(ev.data)); } catch { /* ignore malformed */ }
       };
       es.onerror = () => {
-        setState("closed");
+        clearTimeout(giveUp);
         es?.close();
-        if (!stopped) retry = setTimeout(connect, 3000);
+        sseFailures++;
+        if (sseFailures >= 2) startPolling();
+        else if (!stopped) { setState("closed"); timer = setTimeout(connect, 2000); }
       };
     };
     connect();
     return () => {
       stopped = true;
-      clearTimeout(retry);
+      clearTimeout(timer);
       es?.close();
     };
   }, [enabled]);

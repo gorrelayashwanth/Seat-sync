@@ -5,6 +5,7 @@ const NAV: Record<string, { to: string; label: string }[]> = {
   examcell: [
     { to: "/dashboard", label: "Dashboard" },
     { to: "/live", label: "Live transfer" },
+    { to: "/upload", label: "Upload data" },
     { to: "/students", label: "Students" },
     { to: "/rooms", label: "Rooms" },
     { to: "/rules", label: "Rules" },

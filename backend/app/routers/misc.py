@@ -83,6 +83,16 @@ def dashboard(exam_date: str | None = None, exam_session: str | None = None, pri
     }
 
 
+@router.get("/events/poll")
+def poll(after: int = -1, _: Principal = require(*STAFF)):
+    """Fallback for SSE: messages after an id. after=-1 returns only the current position."""
+    if after < 0:
+        _, latest = events.since(10**12)
+        return {"messages": [], "latest": latest}
+    messages, latest = events.since(after)
+    return {"messages": messages, "latest": latest}
+
+
 @router.get("/events/stream")
 async def stream(request: Request, _: Principal = require(*STAFF)):
     queue = events.subscribe()

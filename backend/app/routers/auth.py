@@ -1,3 +1,4 @@
+import threading
 from datetime import timedelta
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
@@ -12,6 +13,11 @@ from ..security import Principal, current_principal, end_session, require, start
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
 HOME = {Role.STUDENT: "/my-seat", Role.EXAMCELL: "/dashboard", Role.CONTROLLER: "/approval"}
+
+
+# Staff lockout, kept in memory: 5 failed tries lock an email for 5 minutes.
+_staff_failures: dict[str, tuple[int, object]] = {}
+_staff_lock = threading.Lock()
 
 
 class StaffLogin(BaseModel):
@@ -31,9 +37,25 @@ def _me(payload: dict) -> dict:
 
 @router.post("/staff/login")
 def staff_login(body: StaffLogin, response: Response, session: Session = Depends(get_session)):
-    user = session.exec(select(StaffUser).where(StaffUser.email == body.email.strip().lower())).first()
+    settings = get_settings()
+    email = body.email.strip().lower()
+    now = utcnow()
+    with _staff_lock:
+        count, locked_until = _staff_failures.get(email, (0, None))
+    if locked_until and locked_until > now:
+        minutes = max(1, int((locked_until - now).total_seconds() // 60) + 1)
+        raise HTTPException(status_code=423, detail=f"Too many failed tries. Try again in {minutes} minute(s).")
+    user = session.exec(select(StaffUser).where(StaffUser.email == email)).first()
     if user is None or not verify_password(user.password_hash, body.password):
+        count += 1
+        with _staff_lock:
+            if count >= settings.student_lock_attempts:
+                _staff_failures[email] = (0, now + timedelta(minutes=settings.student_lock_minutes))
+            else:
+                _staff_failures[email] = (count, None)
         raise HTTPException(status_code=401, detail="Email or password is not correct.")
+    with _staff_lock:
+        _staff_failures.pop(email, None)
     payload = start_session(response, kind="staff", id=user.id, role=user.role, name=user.full_name, login=user.email)
     return _me(payload)
 

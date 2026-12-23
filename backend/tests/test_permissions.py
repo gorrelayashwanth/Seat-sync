@@ -112,3 +112,23 @@ def test_session_cookie_flags(anon):
     assert "HttpOnly" in session_cookie
     assert "SameSite=lax" in session_cookie or "samesite=lax" in session_cookie.lower()
     assert "Max-Age=7200" in session_cookie
+
+
+def test_staff_lockout_after_five_failures(anon):
+    from app.routers import auth
+    auth._staff_failures.clear()
+    for _ in range(5):
+        r = anon.post("/api/auth/staff/login", json={"email": "controller@example.com", "password": "wrong"})
+        assert r.status_code == 401
+    r = anon.post("/api/auth/staff/login", json={"email": "controller@example.com", "password": "ctrl-pass"})
+    assert r.status_code == 423
+    auth._staff_failures.clear()
+
+
+def test_event_poll_fallback(examcell, anon):
+    from app.services import events
+    start = examcell.get("/api/events/poll").json()["latest"]
+    events.publish("test", {"n": 1})
+    got = examcell.get(f"/api/events/poll?after={start}").json()["messages"]
+    assert [m["channel"] for m in got] == ["test"]
+    assert anon.get("/api/events/poll").status_code == 401

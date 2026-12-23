@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { api, fmtTime } from "../api";
+import AgentFlow from "../components/AgentFlow";
 import Explain from "../components/Explain";
 import PlanMaps from "../components/PlanMaps";
 import { courseColors } from "../components/SeatMap";
@@ -119,6 +120,11 @@ export default function Replan() {
         subtitle="Describe what changed. The agent understands it, you confirm, the solver repairs the plan moving as few students as possible."
         right={<div className="flex items-center gap-3">{agent && (agent.offline ? <Badge tone="warn">Offline mode</Badge> : <Badge tone="good">Agent: {agent.model}</Badge>)}<SessionPicker onChange={setSel} /></div>}
       />
+      <Card className="mb-5">
+        <h2 className="mb-1 text-xl font-bold text-brand-dark">How the agent works</h2>
+        <p className="mb-3 text-slate-600">Type a change below and watch each step light up. The agent pauses twice for people: you confirm what it understood, and the controller approves the new plan.</p>
+        <AgentFlow steps={run?.steps || []} />
+      </Card>
       <Card className="mb-5">
         <form onSubmit={submit}>
           <label className="label text-lg" htmlFor="change">What changed?</label>

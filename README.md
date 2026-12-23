@@ -80,6 +80,55 @@ This dataset fills all 600 seats exactly, so there are no spare seats. Closing a
 
 ---
 
+## Simple usage guide
+
+Log in at the start page. **Staff** tab: email and password. **Student** tab: roll number and date of birth.
+
+| Step | Who | Where | What to press |
+|---|---|---|---|
+| 1. Get students in | Exam cell | **Live transfer** | **Sync now** pulls from the portal; webhooks arrive on their own and appear live |
+| 1b. Or upload a file | Exam cell | **Upload data** | **Download template**, choose the file, **Preview**, then **Import** |
+| 2. Check students | Staff | **Students** | Search box; pick the exam session at the top right |
+| 3. Rooms | Exam cell | **Rooms** | Set the room count, names and capacity; click a seat to mark it broken; **Save rooms** |
+| 4. Rules | Exam cell | **Rules** | Type a rule in plain English, **Understand**, then **Confirm** (or **Edit** / **Discard**) |
+| 5. Plan | Exam cell | **Seating plan** | **Generate plan**, check the verifier card, **Send for approval**, **Download room charts (PDF)** |
+| 6. Approve | Controller | **Approval** | Pick the plan, look at the changes, **Approve and publish** or **Reject** |
+| 7. Students | Student | **My seat** | See the room and seat; **Download hall ticket** |
+| 8. Something breaks | Exam cell | **Re-plan** | Type what changed (or press an example), **Understand**, **Confirm and re-plan**; then the controller approves |
+| History | Staff | **Change log** | Every change, who made it and why |
+
+### Showing the agent workflow
+
+Open **Re-plan**. At the top, a six-box diagram shows the agent's steps: **Understand**, **You confirm**, **Apply change**, **Re-plan**, **Verify**, **Controller approves**. Type `Room 204 has no power` and press **Understand**. Each box lights up as the backend reports that step live. The agent pauses at box 2 until you press **Confirm and re-plan**. When no valid plan exists, it takes the other branch and explains why instead.
+
+Without an `ANTHROPIC_API_KEY` the agent runs in **Offline mode**. Offline mode understands closed rooms, reopened rooms and broken seats. Add a key in `backend/.env` for free-form sentences.
+
+## Deploying to Cloudflare Pages
+
+The page you open (`https://seatsync-2ny.pages.dev`) is hosted on Cloudflare Pages. Every `/api/...` call goes through a small Pages Function (`frontend/functions/api/[[path]].ts`) to the backend. The backend is Python, OR-Tools and SQLite, so it cannot run on Pages. It runs on the laptop, and a Cloudflare Tunnel connects the two. Because the browser only talks to `pages.dev`, login cookies keep working.
+
+Each time you want the site online:
+
+```powershell
+# Terminal 1: backend
+cd backend; .venv\Scripts\python -m uvicorn app.main:app --port 8000
+
+# Terminal 2: tunnel. It prints a URL like https://random-words.trycloudflare.com
+& "C:\Program Files (x86)\cloudflared\cloudflared.exe" tunnel --url http://127.0.0.1:8000
+
+# Terminal 3: tell Pages where the backend is (paste the tunnel URL), then redeploy
+cd frontend
+npx wrangler pages secret put BACKEND_URL --project-name seatsync
+npm run build; npx wrangler pages deploy dist --project-name seatsync --branch main
+```
+
+Things to know:
+
+- **The laptop must stay on.** If the backend or the tunnel stops, the site shows "The SeatSync backend is offline".
+- **The quick tunnel URL changes every run.** Repeat Terminal 3 each time. For a fixed URL, create a named tunnel in the Cloudflare dashboard.
+- **Before sharing the link,** change `SESSION_SECRET` and the staff passwords in `backend/.env`. Five wrong staff passwords lock that account for 5 minutes.
+- **Live updates** use streaming. If the tunnel blocks streaming, the page switches by itself to checking every 1.5 seconds.
+
 ## Demo script (about 5 minutes)
 
 1. **Reset the demo.** Run `scripts\reset_demo.py`, then start both terminals.

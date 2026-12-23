@@ -15,6 +15,7 @@ import Replan from "./pages/Replan";
 import Rooms from "./pages/Rooms";
 import Rules from "./pages/Rules";
 import SeatingPlan from "./pages/SeatingPlan";
+import Upload from "./pages/Upload";
 import Students from "./pages/Students";
 
 // Hiding a page is only convenience: every API route also checks the role on the server.
@@ -48,6 +49,7 @@ createRoot(document.getElementById("root")!).render(
             <Route path="/rooms" element={<Only roles={STAFF}><Rooms /></Only>} />
             <Route path="/rules" element={<Only roles={STAFF}><Rules /></Only>} />
             <Route path="/plan" element={<Only roles={STAFF}><SeatingPlan /></Only>} />
+            <Route path="/upload" element={<Only roles={["examcell"]}><Upload /></Only>} />
             <Route path="/replan" element={<Only roles={["examcell"]}><Replan /></Only>} />
             <Route path="/approval" element={<Only roles={STAFF}><Approval /></Only>} />
             <Route path="/changelog" element={<Only roles={STAFF}><ChangeLog /></Only>} />
